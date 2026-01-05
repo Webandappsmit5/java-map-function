@@ -43,6 +43,21 @@ const htmlString = products.map(product => `
 // 3. Update the HTML output
 container.innerHTML = htmlString;
 
+var i=0
+while(i<4){
+    var USER_INPUT=Number(prompt("enter your number"))
+
+    if(USER_INPUT%2==0){
+        console.log("this is even number")
+
+    }else{
+        console.log("THIS IS ODD NUMBER")
+    }
+ i++;
+}
+
+
+
 
 
 
